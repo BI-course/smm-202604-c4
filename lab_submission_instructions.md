@@ -24,9 +24,9 @@
 
 | **Details**                                                                                                                           | **Comment** |
 | :------------------------------------------------------------------------------------------------------------------------------------ | :---------- |
-| **Student ID**                                                                                                                        |             |
-| **Name**                                                                                                                              |             |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
+| **Student ID**                                                                                                                        | 138772 |
+| **Name**                                                                                                                              | Eddie Karira |
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** | I containerised the Flask ML API (branch https://github.com/BI-course/smm-202604-c4/tree/feature/docker-nginx, PR 3). I wrote a multi-stage Dockerfile that runs the API under Gunicorn (5 workers) on port 8000, a docker-compose file with a Gunicorn app service and an Nginx service, and an Nginx config that serves the static frontend on / and proxies /api/ to Gunicorn, with self-signed certificates generated in lab_setup.sh. I tested all four model endpoints (regression, classification, clustering, association rules) through Nginx and got 200 OK from each. I learned why a production WSGI server and a reverse proxy sit in front of Flask instead of the development server, and how compose wires the containers together. |
 
 **Member 4:**
 
